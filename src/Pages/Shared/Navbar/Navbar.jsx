@@ -1,6 +1,6 @@
 import React from "react";
 import Logo from "../../../components/Logo/Logo";
-import { NavLink } from "react-router";
+import { Link, NavLink } from "react-router";
 
 export default function Navbar() {
   const links = (
@@ -19,7 +19,7 @@ export default function Navbar() {
 
   return (
     <div className="relative w-full">
-      {/* ✅ Background Gradient Layer */}
+     
       <div
         className="absolute inset-0 -z-10"
         style={{
@@ -32,7 +32,7 @@ export default function Navbar() {
         }}
       />
 
-      {/* ✅ Navbar */}
+      {/* Navbar */}
       <div className="navbar bg-transparent backdrop-blur-md shadow-sm">
         {/* Left */}
         <div className="navbar-start">
@@ -70,9 +70,11 @@ export default function Navbar() {
 
         {/* Right Button */}
         <div className="navbar-end">
+          <Link to="/auth">
           <a className="btn btn-primary rounded-xl px-6">
             Button
           </a>
+          </Link>
         </div>
       </div>
     </div>
